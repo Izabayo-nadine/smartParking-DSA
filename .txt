@@ -1,0 +1,10 @@
+TRANSACTION HISTORY
+
+Plate: RAD 300 C
+Type: Car
+Slot: 1
+Hours: 1
+Fee: 1000 RWF
+----------------------
+Entry: 2026-06-11 11:05:31
+Exit: 2026-06-11 11:06:17
